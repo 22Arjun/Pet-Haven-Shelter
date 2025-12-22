@@ -91,7 +91,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - Built with ❤️ for animal lovers everywhere.
 - Thanks to the [React](https://reactjs.org/) and [Vite](https://vitejs.dev/) teams for amazing tools.
 - Pet photos sourced from [ExpertPhotography]('https://expertphotography.b-cdn.net/wp-content/uploads/2019/11/Cute-Kitten-Picture-group.jpg');
-- Huge Thanks to Harkirat Singh 
+- Huge Thanks to @hkirat
 
 ---
 
